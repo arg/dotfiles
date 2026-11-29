@@ -51,6 +51,7 @@ docker:
       volumes:
         - "{{ docker_directory }}/plex:/config"
         - "{{ home_directory }}/media/videos:/videos"
+        - "{{ home_directory }}/media/music:/music"
       devices:
         - "/dev/dri:/dev/dri"
       host: "plex.arg.network"

@@ -59,7 +59,7 @@ ansible-playbook <playbook> [--tags <tag>]
 
 **Ansible**
 
-- Double-quote every string scalar: `name`, `register`, `when`, `hosts`, paths, and modes (`"0644"`). Leave numbers and `true`/`false` unquoted.
+- Double-quote every string scalar, paths and modes (`"0644"`). Leave numbers and `true`/`false` unquoted.
 - Use FQCN modules (`ansible.builtin.*`, `ansible.posix.*`, `community.general.*`, `community.docker.*`). Only `import_tasks` is used unqualified.
 - Don't start files with `---`.
 - Give every task a sentence-case, imperative `name`. `import_tasks` entries are the only tasks without one.
@@ -78,13 +78,13 @@ ansible-playbook <playbook> [--tags <tag>]
 
 - Lua with double quotes. Sections are wrapped in `{{{ }}}` fold markers. Keymaps carry a `desc`.
 - Pin every lazy.nvim plugin by `commit = "<sha>"`, with a trailing comment like `-- v1.2.3+4 (YYYY-MM-DD)` or `-- main@YYYY-MM-DD`.
-- When updating a plugin, pick a release published at least a week ago.
+- When updating a plugin, pick a release published at least two weeks ago.
 
 **Shell**
 
 - Scripts in `home/.local/bin/` use `#!/usr/bin/env bash` and `[[ … ]]`.
 - Shell templates deployed by Ansible use `#!/bin/sh`, usually with `set -eu`.
-- Custom fish commands (`e`, `tm`, `archive`, …) declare named args (`-a`) and a description (`-d`). Platform differences are handled with `uname` checks.
+- Custom fish commands (`e`, `tm`, `archive`, etc.) declare named args (`-a`) and a description (`-d`). Platform differences are handled with `uname` checks.
 
 ## Boundaries
 
@@ -102,7 +102,7 @@ ansible-playbook <playbook> [--tags <tag>]
 
 **Never**
 
-- Run interactive commands such as `make secrets` (1Password sign-in) or `ansible-vault edit`.
+- Run interactive commands such as `make secrets` or `ansible-vault edit`.
 - Print or commit decrypted vault contents.
 - Let Docker publish ports past UFW. `files/docker/daemon.json` binds published ports to `127.0.0.1`, and Docker must respect UFW rules.
 - Use unpinned Neovim plugins, or GitHub packages without a `sha256`.
