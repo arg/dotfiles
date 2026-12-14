@@ -1,0 +1,31 @@
+gui:
+  theme:
+    activeBorderColor:
+      - "#fabd2f"
+    inactiveBorderColor:
+      - "#928374"
+    searchingActiveBorderColor:
+      - "#fe8019"
+    optionsTextColor:
+      - "#83a598"
+    selectedLineFgColor:
+      - "default"
+    selectedLineBgColor:
+      - "#3c3836"
+    inactiveViewSelectedLineBgColor:
+      - "#32302f"
+    cherryPickedCommitFgColor:
+      - "#282828"
+    cherryPickedCommitBgColor:
+      - "#8ec07c"
+    markedBaseCommitFgColor:
+      - "#282828"
+    markedBaseCommitBgColor:
+      - "#fabd2f"
+    unstagedChangesColor:
+      - "#fb4934"
+    defaultFgColor:
+      - "#ebdbb2"
+# git:
+#   diffRenderers:
+#     - command: "delta --paging=never"

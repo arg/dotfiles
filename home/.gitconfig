@@ -11,6 +11,18 @@
   autocrlf = input
   excludesfile = ~/.gitignore
   attributesfile = ~/.gitattributes
+  pager = delta
+
+[interactive]
+  diffFilter = delta --color-only
+
+[delta]
+  syntax-theme = gruvbox-dark
+  navigate = true
+  minus-style = syntax "#3c1f1e"
+  minus-emph-style = syntax "#722529"
+  plus-style = syntax "#32361a"
+  plus-emph-style = syntax "#62693e"
 
 [fetch]
   prune = true

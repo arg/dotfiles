@@ -55,6 +55,8 @@
 	cy5cblxuSWYgeW91IGZpbmQgbm90aGluZyB3b3J0aCBmaXhpbmcsIHNheSBzbyBwbGFp
 	bmx5LiJ9XQ==
 	</data>
+	<key>CompactMinimalTabBarHeight</key>
+	<real>38</real>
 	<key>Custom Color Presets</key>
 	<dict>
 		<key>Gruvbox Dark</key>
@@ -403,6 +405,8 @@
 	<string>109417EF-3536-401C-8CF6-49F394ACED79</string>
 	<key>Default Browser Profile Guid</key>
 	<string>109417EF-3536-401C-8CF6-49F394ACED79</string>
+	<key>DefaultTabBarHeight</key>
+	<real>24</real>
 	<key>DimBackgroundWindows</key>
 	<false/>
 	<key>DimInactiveSplitPanes</key>
@@ -412,6 +416,8 @@
 	<key>DisableFullscreenTransparency</key>
 	<true/>
 	<key>DoubleClickPerformsSmartSelection</key>
+	<true/>
+	<key>DrawBottomLineForHorizontalTabBar</key>
 	<true/>
 	<key>EnableDivisionView</key>
 	<true/>
@@ -640,6 +646,8 @@
 	<string>com.apple.keylayout.US</string>
 	<key>LanguageAgnosticKeyBindings</key>
 	<true/>
+	<key>LeftTabBarWidth</key>
+	<real>224</real>
 	<key>NeverWarnAboutShortLivedSessions_109417EF-3536-401C-8CF6-49F394ACED79</key>
 	<true/>
 	<key>NeverWarnAboutShortLivedSessions_109417EF-3536-401C-8CF6-49F394ACED79_selection</key>
@@ -1788,6 +1796,8 @@
 			<key>Shortcut</key>
 			<string></string>
 			<key>Show Offscreen Command line</key>
+			<false/>
+			<key>Show Rich Tab Content</key>
 			<false/>
 			<key>Show Status Bar</key>
 			<false/>
@@ -3374,8 +3384,10 @@
 	<key>ShowFullScreenTabBar</key>
 	<true/>
 	<key>ShowNewOutputIndicator</key>
-	<true/>
+	<false/>
 	<key>ShowPaneTitles</key>
+	<false/>
+	<key>ShowTabSwitcherWhenCyclingTabs</key>
 	<false/>
 	<key>SoundForEsc</key>
 	<false/>
@@ -3389,6 +3401,8 @@
 	<integer>1</integer>
 	<key>TabViewType</key>
 	<integer>0</integer>
+	<key>TabsHaveCloseButton</key>
+	<true/>
 	<key>TerminalMargin</key>
 	<integer>0</integer>
 	<key>TerminalVMargin</key>
